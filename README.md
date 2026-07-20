@@ -10,10 +10,12 @@ One page per big idea. Each page pins the primary source at the top, frames the 
 
 - `index.html` — the hub: two-color legend (amber = the diagnosis / cyan = the prescription), filterable card clusters, a localStorage reading log.
 - `paper.css` — shared stylesheet for the interior pages.
-- `casts/` — *Office Hours* episodes (seeded with **Ending Your Phone Addiction**).
-- `books/` — the trilogy: *From Strength to Strength*, *Build the Life You Want*, *Love Your Enemies*.
+- `casts/` — *Office Hours* episodes: **Ending Your Phone Addiction**, **The Lie That's Keeping You Addicted to Work**, **The 9-Step Evening Protocol**, **3 Ways to Want Less**, **Metacognition** — plus `all-episodes.html`, a complete index of all 119 channel uploads.
+- `books/` — all five: *The Meaning of Your Life* (2026, latest), *The Happiness Files* (2025), *Build the Life You Want*, *From Strength to Strength*, *Love Your Enemies*.
 - `ideas/` — the core models: the three happiness macronutrients, the reverse bucket list.
-- `column/` — *The Atlantic*'s "How to Build a Life."
+- `column/` — *The Atlantic*'s "How to Build a Life": a curated theme tour plus `all-articles.html`, the complete 283-item archive (2020–2025).
+
+Cast pages are built from the episode transcripts (pulled via `yt-dlp` auto-subs, cleaned); the episode and article indexes are enumerated from the YouTube channel and The Atlantic's column index + the Wayback Machine.
 
 ## Editorial rules
 
